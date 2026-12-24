@@ -1,16 +1,23 @@
-## Hi there 👋
+# Hi 👋, I'm Gajanan Pangul
 
-<!--
-**gajananpangul07-dev/gajananpangul07-dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 🚀 Aspiring Software Developer | Student
 
-Here are some ideas to get you started:
+Welcome to my GitHub Profile!
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🌱 I'm currently learning Web Development.
+- 💻 Interested in HTML, CSS, JavaScript and Python.
+- 🎯 My goal is to become a skilled developer.
+- 🚀 Participating in 15 Days Dev Challenge.
+- 🤝 Always ready to learn new things.
+
+### 🛠️ Skills
+- HTML
+- CSS
+- JavaScript
+- Python
+- Git & GitHub
+
+### 📫 Connect with me
+- GitHub: [@gajananpangul07-dev](https://github.com/gajananpangul07-dev)
+
+⭐ Thanks for visiting my profile!
